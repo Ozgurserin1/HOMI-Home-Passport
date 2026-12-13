@@ -1,4 +1,9 @@
 
+![HOMI App Overview](assets/HOMI-App-Overview.png)
+
+![HOMI App Features](assets/HOMI-App-Features.png)
+
+
 # HOMI – Home Passport
 
 **HOMI** is a React Native mobile application designed to help users organise household belongings, purchase information, receipts and product warranties in one place.
