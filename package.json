@@ -1,0 +1,58 @@
+{
+  "name": "homi",
+  "productName": "HOMI - Home Passport",
+  "version": "1.0.0",
+  "description": "HOMI - Your Digital Home",
+  "main": "electron-main.cjs",
+  "dependencies": {
+    "@expo/vector-icons": "^15.0.2",
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "@supabase/supabase-js": "^2.120.0",
+    "expo": "~58.1.1",
+    "expo-document-picker": "~58.0.5",
+    "expo-file-system": "~58.0.16",
+    "expo-image-picker": "~58.0.10",
+    "expo-sharing": "~58.0.24",
+    "expo-splash-screen": "~58.0.15",
+    "expo-status-bar": "~58.0.5",
+    "expo-video": "~58.0.14",
+    "express": "^5.3.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-native": "0.88.1",
+    "react-native-url-polyfill": "^4.0.0",
+    "react-native-web": "^0.21.4"
+  },
+  "scripts": {
+    "start": "electron .",
+    "expo": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "export:web": "expo export --platform web",
+    "pack:win": "electron-builder --win dir"
+  },
+  "build": {
+    "appId": "com.homi.homepassport",
+    "productName": "HOMI",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "electron-main.cjs",
+      "dist/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "dir"
+      ]
+    },
+    "asar": true
+  },
+  "private": true,
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0"
+  }
+}
